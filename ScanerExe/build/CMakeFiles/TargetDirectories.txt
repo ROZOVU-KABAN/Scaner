@@ -1,0 +1,3 @@
+C:/Users/caxax/OneDrive/Рабочий стол/cmakeFolder/ScanerExe/build/CMakeFiles/scaner.dir
+C:/Users/caxax/OneDrive/Рабочий стол/cmakeFolder/ScanerExe/build/CMakeFiles/ALL_BUILD.dir
+C:/Users/caxax/OneDrive/Рабочий стол/cmakeFolder/ScanerExe/build/CMakeFiles/ZERO_CHECK.dir

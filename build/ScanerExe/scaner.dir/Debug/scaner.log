@@ -1,0 +1,9 @@
+﻿  Building Custom Rule C:/Users/caxax/OneDrive/Рабочий стол/cmakeFolder/ScanerExe/CMakeLists.txt
+  CmdParser.cpp
+  Timer.cpp
+  pch.cpp
+  scaner.cpp
+  Создание кода...
+  scaner.vcxproj -> C:\Users\caxax\OneDrive\Рабочий стол\cmakeFolder\build\ScanerExe\Debug\scaner.exe
+  "pwsh.exe" не является внутренней или внешней
+  командой, исполняемой программой или пакетным файлом.

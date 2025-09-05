@@ -1,0 +1,10 @@
+﻿  Building Custom Rule C:/Users/caxax/OneDrive/Рабочий стол/cmakeFolder/ScanerDll/CMakeLists.txt
+  Logger.cpp
+  Scaner.cpp
+C:\Users\caxax\OneDrive\Рабочий стол\cmakeFolder\ScanerDll\src\Logger.cpp(1,10): error C1083: Не удается открыть файл включение: pch.h: No such file or directory,
+  dllmain.cpp
+C:\Users\caxax\OneDrive\Рабочий стол\cmakeFolder\ScanerDll\src\Scaner.cpp(1,10): error C1083: Не удается открыть файл включение: pch.h: No such file or directory,
+C:\Users\caxax\OneDrive\Рабочий стол\cmakeFolder\ScanerDll\src\dllmain.cpp(2,10): error C1083: Не удается открыть файл включение: pch.h: No such file or directory,
+  pch.cpp
+C:\Users\caxax\OneDrive\Рабочий стол\cmakeFolder\ScanerDll\src\pch.cpp(3,10): error C1083: Не удается открыть файл включение: pch.h: No such file or directory,
+  Создание кода...

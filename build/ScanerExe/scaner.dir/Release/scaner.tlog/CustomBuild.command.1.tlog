@@ -1,0 +1,10 @@
+^C:\USERS\CAXAX\ONEDRIVE\РАБОЧИЙ СТОЛ\CMAKEFOLDER\SCANEREXE\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" "-SC:/Users/caxax/OneDrive/Рабочий стол/cmakeFolder" "-BC:/Users/caxax/OneDrive/Рабочий стол/cmakeFolder/build" --check-stamp-file "C:/Users/caxax/OneDrive/Рабочий стол/cmakeFolder/build/ScanerExe/CMakeFiles/generate.stamp"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

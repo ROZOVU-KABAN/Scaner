@@ -1,0 +1,9 @@
+C:/Users/caxax/OneDrive/Рабочий стол/cmakeFolder/build/CMakeFiles/INSTALL.dir
+C:/Users/caxax/OneDrive/Рабочий стол/cmakeFolder/build/CMakeFiles/ALL_BUILD.dir
+C:/Users/caxax/OneDrive/Рабочий стол/cmakeFolder/build/CMakeFiles/ZERO_CHECK.dir
+C:/Users/caxax/OneDrive/Рабочий стол/cmakeFolder/build/ScanerExe/CMakeFiles/scaner.dir
+C:/Users/caxax/OneDrive/Рабочий стол/cmakeFolder/build/ScanerExe/CMakeFiles/INSTALL.dir
+C:/Users/caxax/OneDrive/Рабочий стол/cmakeFolder/build/ScanerExe/CMakeFiles/ALL_BUILD.dir
+C:/Users/caxax/OneDrive/Рабочий стол/cmakeFolder/build/ScanerDll/CMakeFiles/ScanerDLL.dir
+C:/Users/caxax/OneDrive/Рабочий стол/cmakeFolder/build/ScanerDll/CMakeFiles/INSTALL.dir
+C:/Users/caxax/OneDrive/Рабочий стол/cmakeFolder/build/ScanerDll/CMakeFiles/ALL_BUILD.dir

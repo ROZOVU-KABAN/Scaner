@@ -1,0 +1,10 @@
+^C:\USERS\CAXAX\ONEDRIVE\РАБОЧИЙ СТОЛ\CMAKEFOLDER\SCANEREXE\BUILD\CMAKEFILES\8A5A11460B8C9761B89E29D815F84761\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" "-SC:/Users/caxax/OneDrive/Рабочий стол/cmakeFolder/ScanerExe" "-BC:/Users/caxax/OneDrive/Рабочий стол/cmakeFolder/ScanerExe/build" --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file "C:/Users/caxax/OneDrive/Рабочий стол/cmakeFolder/ScanerExe/build/scaner.sln"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
